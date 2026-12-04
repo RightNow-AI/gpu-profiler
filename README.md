@@ -8,7 +8,7 @@
 
 **Open-source web-based GPU performance visualization tool that transforms NVIDIA profiling data into interactive insights for CUDA engineers.**
 
-> Part of the [RightNow AI](https://www.rightnowai.co/) ecosystem. Want 180x more powerful AI assistance for your entire codebase? Try [RightNow AI Code Editor](https://www.rightnowai.co/).
+> Part of [RightNow AI](https://www.rightnowai.co/), a YC-backed GPU research lab.
 
 ---
 
@@ -173,14 +173,6 @@ Found a bug or have a feature request? [Open an issue](https://github.com/rightn
 - [ ] **Code mapping** - Upload kernel source code for line-by-line analysis
 - [ ] **Collaborative features** - Team workspaces and annotations
 - [ ] **API access** - Programmatic access for CI/CD integration
-
-## Enterprise
-
-Need advanced features for your team? [RightNow AI](https://rightnow.ai) offers:
-- **Live inline profiling** in the AI-powered code editor
-- **Custom optimization rules** for your specific kernels
-- **Advanced AI analysis** with natural language explanations
-- **Team collaboration** features and workspace management
 
 ## Performance Features
 
